@@ -1,92 +1,98 @@
-# Programació d'Aplicacions a Internet (PAI) · UAB 2026
+# Programació d'Aplicacions a Internet (PAI) · UAB · 2026–2027
 
 <p align="center">
   <img src="./assets/img/PAI-logo.png" alt="Logotip PAI" width="180">
 </p>
 
-Repositori de pràctiques, exemples de teoria i exercicis de l'assignatura **Programació d'Aplicacions a Internet (PAI)** del grau a la **Universitat Autònoma de Barcelona (UAB)**.
+Materials de classe, exemples i exercicis de **Programació d'Aplicacions a Internet**, assignatura de segon curs del **Grau en Gestió de Ciutats Intel·ligents i Sostenibles** de la **Universitat Autònoma de Barcelona**.
 
----
+| Dada | Informació |
+| --- | --- |
+| Curs acadèmic | 2026–2027 |
+| Curs i semestre | 2n curs · 1r semestre |
+| Codi de l'assignatura | 106937 |
+| Caràcter i crèdits | Obligatòria · 6 ECTS |
+| Professor de contacte | Marc Esteve García |
 
-## 📚 Contingut i Temari
+Dades acadèmiques segons la [guia docent de PAI 2026–2027](https://apps.uab.cat/guies/public/html/2026/assignatura/106937/ca) i el [pla d'estudis del grau](https://www.uab.cat/web/estudiar/llistat-de-graus/pla-d-estudis/pla-d-estudis-i-horaris/gestio-de-ciutats-intel-ligents-i-sostenibles-1345467811493.html?param1=1345879340825).
 
-El repositori està organitzat en mòduls temàtics progressius:
+## L'assignatura en el context del grau
 
-### [01. Introducció a documents HTML](./01_Introduccio_HTML/)
-Fonaments de l'estructura web amb HTML5 semàntic.
-* **Exemples i Teoria:** Capçaleres (`<h1>`-`<h6>`), paràgrafs, format de text, enllaços (`<a>`), llistes ordenades i desordenades (`<ol>`, `<ul>`), imatges (`<img>`) i estructura del cos (`<header>`, `<nav>`, `<main>`, `<article>`, `<aside>`, `<footer>`).
-* **Exercicis i Proves:** Proves d'aprenentatge inicials i exercicis de maquetació bàsica.
+PAI dona continuïtat als fonaments d'Informàtica i Programació de primer curs i els aplica al desenvolupament web. Hi treballarem tres tecnologies que es complementen:
 
-### [02. Introducció a estils CSS](./02_Introduccio_CSS/)
-Presentació, estils i disseny visual amb CSS3.
-* **Exemples i Teoria:** Colors i fons, selectors per etiqueta, classe (`.`) i identificador (`#`), model de caixa (*box model*: margin, border, padding, content) i càrrega de fulls d'estil externs.
-* **Exercicis:** Projectes i pràctiques com *Ciutats Intel·ligents*, maquetació temàtica de *Pixar* i exercicis d'estils combinats.
+- **HTML:** estructurar el contingut de les pàgines i els formularis.
+- **CSS:** definir-ne la presentació, la distribució i l'adaptació a diferents pantalles.
+- **JavaScript:** processar dades, aplicar la lògica del programa i donar resposta a les accions de l'usuari.
 
-### [03. JavaScript Fonamental](./03_JavaScript/)
-Introducció a la programació interactiva al costat del client (ES6+).
-* **Exemples i Teoria:** Vinculació entre HTML i fitxers `.js`, sortida per consola (`console.log`), finestres emergents interactives (`alert`, `prompt`), tractament i conversió de tipus de dades (`Number()`, `parseInt()`, etc.).
-* **Stack Frontend:** Exemple integrat complet combinant HTML, CSS i JS en un mateix component interactiu.
-* **Exercicis:** Exercicis pràctics d'entrada/sortida i operacions bàsiques.
+En el context del grau, aquestes eines permeten construir interfícies per consultar informació i resoldre problemes de gestió urbana. Els materials d'aquest repositori inclouen exemples de tractament de **temperatures**, càlcul de **tarifes d'aparcament**, control d'**aforament** i representació de **persones i vehicles** amb objectes.
 
-### [04. Estructures de control a JavaScript](./04_Estructures_Control_JS/)
-Lògica de programació, control de flux i iteracions.
-* **Condicionals:** Bifurcacions amb `if`, `if-else` i selecció múltiple amb `switch`.
-* **Bucles:** Estructures repetitives amb `while`, `do-while` i bucle `for` comptador.
-* **Solucions:** Resolució estructurada de la bateria d'exercicis pràctics (parell/imparell, comprovació de signes, càlculs acumuladors, etc.).
+El programa complet també inclou Internet i servidors web, formularis i esdeveniments, biblioteques JavaScript, allotjament web i gestors de continguts. Es pot consultar a la [guia docent del curs](https://apps.uab.cat/guies/public/html/2026/assignatura/106937/ca). La taula següent recull els materials que ja són presents al repositori.
 
----
+## Materials del repositori
 
-## 📁 Estructura del Repositori
+| Carpeta | Contingut | Fitxer per començar |
+| --- | --- | --- |
+| [01_Introduccio_HTML](./01_Introduccio_HTML/) | Elements HTML, títols, paràgrafs, llistes, enllaços, imatges i estructura del document. | [primer.html](./01_Introduccio_HTML/exemples/primer.html) |
+| [02_Introduccio_CSS](./02_Introduccio_CSS/) | Selectors, colors, model de caixa i exercicis de presentació, incloent una pàgina sobre ciutats intel·ligents. | [ciutats-intelligents.html](./02_Introduccio_CSS/exercicis/ciutats-intelligents/ciutats-intelligents.html) |
+| [03_JavaScript](./03_JavaScript/) | Connexió entre HTML i JavaScript, consola, `alert`, `prompt`, conversions i operacions bàsiques. | [exemple-console-log.html](./03_JavaScript/exemples/exemple-console-log.html) |
+| [04_Estructures_Control_JS](./04_Estructures_Control_JS/) | Condicionals `if` i `switch`, i bucles `for`, `while` i `do...while`. | [primer-condicional.html](./04_Estructures_Control_JS/exemples/primer-condicional.html) |
+| [05_Variables_Arrays_JS](./05_Variables_Arrays_JS/) | Variables, taules de dades i recorreguts d'arrays. Càlcul de temperatura màxima, mínima i mitjana. | [exemple1.html](./05_Variables_Arrays_JS/exemples/exemple1.html) |
+| [06_Funcions_JS](./06_Funcions_JS/) | Declaració de funcions, paràmetres, arguments, àmbit de les variables i valors de retorn. | [funcions.html](./06_Funcions_JS/exemples/funcions.html) |
+| [07_Objectes_JS](./07_Objectes_JS/) | Objectes literals, constructors, propietats, modificació de dades i comparació d'objectes. | [objectes.html](./07_Objectes_JS/exemples/objectes.html) |
+| [08_DOM_JS](./08_DOM_JS/) | Selecció d'elements per identificador, etiqueta, classe, nom i selectors CSS; modificació de la pàgina. | [dom.html](./08_DOM_JS/exemples/dom.html) |
+| [00_Examens](./00_Examens/) | Materials d'examen i problemes de temperatures, aparcament i aforament. | [examen1.html](./00_Examens/examen1.html) |
 
-El projecte segueix el principi de **co-location** (agrupació de cada fitxer HTML amb el seu respectiu CSS i JS al mateix directori):
+Segons el bloc, els materials s'agrupen en:
 
-```text
-pai-uab-2026/
-├── index.html                           # Pàgina de benvinguda i inici del projecte
-├── README.md                            # Guia i documentació del repositori
-│
-├── assets/
-│   └── img/                             # Imatges i recursos multimèdia globals
-│
-├── 01_Introduccio_HTML/
-│   ├── exemples/                        # Exemples de teoria d'HTML5
-│   ├── exercicis/                       # Exercicis d'estructura HTML
-│   └── proves/                          # Proves ràpides i esborranys
-│
-├── 02_Introduccio_CSS/
-│   ├── exemples/                        # Selectors, colors i model de caixa
-│   └── exercicis/                       # Pràctiques i projectes CSS (Pixar, Ciutats...)
-│
-├── 03_JavaScript/
-│   ├── exemples/                        # Entrada/sortida, conversions i stack bàsic
-│   └── exercicis/                       # Exercicis de JavaScript inicial
-│
-└── 04_Estructures_Control_JS/
-    ├── exemples/                        # Teoria de condicionals (if, switch) i bucles (while, do-while, for)
-    ├── exercicis/                       # Enunciats de pràctiques
-    └── solucions/                       # Solucions als exercicis de lògica i control de flux
+- `exemples/`: codi per seguir i revisar els conceptes treballats a classe.
+- `exercicis/`: activitats proposades per practicar.
+- `solucions/`: resolucions de referència dels exercicis que en disposen.
+- `proves/`: fitxers de pràctica i proves de codi.
+
+La pàgina [index.html](./index.html) és una benvinguda amb un exemple d'interacció. Les imatges compartides són a [assets/img](./assets/img/).
+
+## Com començar
+
+Cal un **editor de codi**, com Visual Studio Code, i un **navegador** amb les eines de desenvolupador.
+
+Descarrega el repositori des de GitHub amb **Code → Download ZIP** i descomprimeix-lo, o clona'l amb Git:
+
+```bash
+git clone https://github.com/MarcEsteve/pai-uab-2026.git
+cd pai-uab-2026
 ```
 
----
+1. Obre la carpeta del repositori a l'editor.
+2. Tria un exemple de la taula i obre el seu fitxer **`.html` directament al navegador**, amb doble clic o amb l'opció d'obrir un fitxer.
+3. Revisa els fitxers HTML, CSS i JavaScript que utilitza l'exemple.
+4. Desa els canvis a l'editor i recarrega la pàgina al navegador per veure'n el resultat.
 
-## 🚀 Com executar els exemples
+Mantén l'estructura de carpetes perquè els enllaços als scripts, els estils i les imatges funcionin amb les rutes relatives.
 
-1. **Clonar el repositori:**
-   ```bash
-   git clone https://github.com/MarcEsteve/pai-uab-2026.git
-   cd pai-uab-2026
-   ```
+### Revisar JavaScript a la consola
 
-2. **Obrir els fitxers:**
-   * **Opció recomanada (Live Server):** Obre la carpeta amb [VS Code](https://code.visualstudio.com/) i fes clic a **Go Live** amb l'extensió *Live Server* per tenir recàrrega automàtica al navegador.
-   * **Navegador directe:** Obre qualsevol fitxer `.html` directament amb el teu navegador habitual (Chrome, Firefox, Safari, Edge).
-   * **Pàgina inicial:** Pots començar obrint [`index.html`](./index.html) des de l'arrel.
+1. Amb l'HTML obert al navegador, prem **F12** o fes clic dret i tria **Inspeccionar** per obrir les eines de desenvolupador (*Developer Tools*).
+2. Selecciona la pestanya **Consola** (*Console*).
+3. Recarrega la pàgina per veure els missatges de `console.log()` i els possibles errors.
+4. Si l'exemple fa servir `prompt()` o `alert()`, respon els diàlegs que apareixen al navegador.
 
----
+En alguns exercicis i exàmens hi ha scripts o blocs de codi comentats: comprova quin exercici està actiu abans d'executar-los. Si una activitat només té un fitxer `.js`, enllaça'l des d'un HTML al mateix directori amb `<script src="nom-del-fitxer.js"></script>`.
 
-## 🛠️ Bones Pràctiques Aplicades
+## Com practicar
 
-* **Co-location:** Fitxers `.html`, `.css` i `.js` associats es troben a la mateixa carpeta per facilitar la modularitat i l'accés directe.
-* **Semàntica HTML5:** Ús d'etiquetes descriptives (`<header>`, `<nav>`, `<main>`, `<article>`, `<section>`, `<footer>`).
-* **Separació de responsabilitats:** Estructura (HTML), presentació (CSS) i comportament/interactivitat (JS).
-* **Rutes relatives netes:** Rutes coherents per importar recursos i estils locals sense dependències absolutes del sistema de fitxers.
+- Llegeix el codi i intenta anticipar què mostrarà abans d'executar-lo.
+- Contrasta la predicció amb la consola i amb els canvis que es veuen a la pàgina.
+- Modifica una dada o una condició i explica com canvia el resultat.
+- Resol els exercicis i compara després la teva proposta amb les solucions disponibles.
+- Fes servir noms clars, indentació coherent i comentaris que expliquin el propòsit del codi.
+
+## Recursos de consulta i seguiment
+
+El calendari, els lliuraments i els criteris d'avaluació s'han de consultar a la [guia docent de PAI 2026–2027](https://apps.uab.cat/guies/public/html/2026/assignatura/106937/ca) i a l'aula de l'assignatura al Campus Virtual, on també es publiquen les indicacions del professorat.
+
+Per consultar la sintaxi i ampliar els exemples:
+
+- [HTML a MDN](https://developer.mozilla.org/es/docs/Web/HTML).
+- [CSS a MDN](https://developer.mozilla.org/es/docs/Web/CSS).
+- [Guia de JavaScript a MDN](https://developer.mozilla.org/es/docs/Web/JavaScript/Guide).
+- [Model d'objectes del document (DOM) a MDN](https://developer.mozilla.org/es/docs/Web/API/Document_Object_Model).

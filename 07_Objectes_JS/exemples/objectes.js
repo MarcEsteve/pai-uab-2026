@@ -51,20 +51,20 @@ console.log(
 );
 
 
-//Crearem un contructor de objectes Coche
-function Coche(marca, modelo, anyo) {
+// Crearem un constructor d'objectes Cotxe
+function Cotxe(marca, model, any) {
   this.marca = marca;
-  this.modelo = modelo;
-  this.anyo = anyo;
+  this.model = model;
+  this.any = any;
 }
-let coche1 = new Coche("Toyota", "Corolla", 2020);
-let coche2 = new Coche("Honda", "Civic", 2019);
+let cotxe1 = new Cotxe("Toyota", "Corolla", 2020);
+let cotxe2 = new Cotxe("Honda", "Civic", 2019);
 
 console.log(
   "Marca: " +
-    coche1.marca +      
-    ", Modelo: " +
-    coche1.modelo +
-    ", Año: " +
-    coche1.anyo
+    cotxe1.marca +
+    ", Model: " +
+    cotxe1.model +
+    ", Any: " +
+    cotxe1.any
 );

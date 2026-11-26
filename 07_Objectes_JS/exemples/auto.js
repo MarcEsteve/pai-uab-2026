@@ -1,17 +1,17 @@
-// Definimos la clase
-function Auto(marca, modelo, potencia, antiguedad, precio) {
+// Definim el constructor
+function Auto(marca, model, potencia, antiguitat, preu) {
   this.marca = marca;
-  this.modelo = modelo;
+  this.model = model;
   this.potencia = potencia;
-  this.antiguedad = antiguedad;
-  this.precio = precio;
+  this.antiguitat = antiguitat;
+  this.preu = preu;
 }
-// Definimos dos objetos iguales
-let miAuto = new Auto("Seat", "Ibiza", 90, 2010, 5000);
-let miAuto2 = new Auto("Seat", "Ibiza", 90, 2010, 5000);
+// Creem dos objectes amb els mateixos valors a les propietats
+let meuAuto = new Auto("Seat", "Ibiza", 90, 2010, 5000);
+let meuAuto2 = new Auto("Seat", "Ibiza", 90, 2010, 5000);
 
-console.log(miAuto);
+console.log(meuAuto);
 
-miAuto.marca = "Fiat"; // canviem el contingut de la propietat
+meuAuto.marca = "Fiat"; // canviem el contingut de la propietat
 
-console.log(miAuto);
+console.log(meuAuto);

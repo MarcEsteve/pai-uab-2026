@@ -1,5 +1,5 @@
-// Selecciona el elemento con ID 'uniqueElement'
+// Selecciona l'element amb ID 'uniqueElement'
 let uniqueElement = document.getElementById("uniqueElement");
-//A quién?¿ al div REF.
+//A qui? al div REF.
 uniqueElement.style.backgroundColor = "yellow";
-//Acción al div con id='uniqueElement'
+//Acció al div amb id='uniqueElement'
