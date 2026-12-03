@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <title>PAI - Manipulació de Nodes del DOM</title>
+    <link rel="stylesheet" href="nodes.css">
+</head>
+<body>
+
+    <h1>Gestió de sensors de la ciutat</h1>
+
+    <button onclick="afegirSensor()">Afegir sensor</button>
+    <button onclick="afegirSensorPrioritari()">Afegir sensor prioritari</button>
+    <button onclick="eliminarUltimSensor()">Eliminar últim sensor</button>
+
+    <ul id="llistaSensors">
+        <li>Sensor 1: PM2.5 — 12 µg/m³</li>
+        <li>Sensor 2: CO₂ — 540 ppm</li>
+    </ul>
+    <h2>Afegir sensor personalitzat</h2>
+    <form action="" method="get">
+        <label for="tipusSensor">Tipus de sensor:</label>
+        <input type="text" id="tipusSensor" name="tipusSensor" placeholder="Ex: PM10" required>
+        <label for="valorSensor">Valor del sensor:</label>
+        <input type="number" id="valorSensor" name="valorSensor" placeholder="Ex: 20" required>
+        <label for="magnitud">Magnitud:</label>
+        <input type="text" id="magnitud" name="magnitud" placeholder="Ex: µg/m³" required>
+        <button type="button" onclick="afegirSensorPersonalitzat()">Afegir sensor personalitzat</button>
+    </form>
+
+    <script src="nodes.js"></script>
+</body>
+</html>

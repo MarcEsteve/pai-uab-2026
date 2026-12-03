@@ -5,7 +5,10 @@ for (let i = 0; i < items.length; i++) {
 }
 
 // Vull canviar el text del segon element
-// items[1].innerHTML = "Aquest és el segon";
+items[1].innerHTML = "Aquest és el segon";
 
 // Vull tatxar el tercer element
-// items[2].style.textDecoration = "line-through";
+items[2].style.textDecoration = "line-through";
+
+//Vull canviar el background del primer element
+items[0].style.backgroundColor = "purple";

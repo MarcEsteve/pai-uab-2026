@@ -4,10 +4,10 @@ for (let i = 0; i < subtitles.length-1; i++) {
   subtitles[i].style.color = "blue";
 }
 
-// console.log(subtitles.length);
+console.log(subtitles.length);
 
-// subtitles[0].style.color = "blue";
+subtitles[0].style.color = "blue";
 
-// subtitles[1].style.color = "red";
+subtitles[1].style.color = "red";
 
-// subtitles[2].style.color = "green";
+subtitles[2].style.color = "green";
